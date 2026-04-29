@@ -14,7 +14,7 @@ const Chat = () => {
   const [isAnalyzing, setIsAnalyzing] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
   const [isListening, setIsListening] = useState(false);
-  // Tracks which history thread is currently active.
+  // Tracks which histordfdy thread is currently active.
   // When set, follow-up messages stay in that thread (no new sidebar entry).
   const [sessionChatId, setSessionChatId] = useState(null);
   // ID of the message that is currently streaming (shows blinking cursor)
