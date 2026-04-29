@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <g fill="none" stroke="#29C5E6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Left pin: open circle pad + trace curving into left side of arc -->
+    <circle cx="34" cy="36" r="7.5"/>
+    <path d="M 34 43.5 L 34 61 Q 28 70 17 64"/>
+
+    <!-- Center pin: tallest, straight down to arc bottom -->
+    <circle cx="50" cy="19" r="7.5"/>
+    <line x1="50" y1="26.5" x2="50" y2="76"/>
+
+    <!-- Right pin: open circle pad + trace curving into right side of arc -->
+    <circle cx="65" cy="30" r="7.5"/>
+    <path d="M 65 37.5 L 65 61 Q 72 70 83 64"/>
+
+    <!-- Base U-shaped arc -->
+    <path d="M 17 64 Q 50 92 83 64"/>
+
+  </g>
+</svg>
